@@ -2,7 +2,7 @@
 
 
 
-\*\*Nombre del alumno:\*\* \[TU NOMBRE AQUÍ]
+\*\*Nombre del alumno:\*\* \Miguel González García
 
 \*\*Módulo:\*\* Planificación y Administración de Redes / Servicios en Red
 
@@ -33,4 +33,5 @@ Este proyecto ha sido diseñado bajo la metodología de \*\*aula invertida\*\*, 
 \##  Reflexión final
 
 El desarrollo de este tema es fundamental para cualquier administrador de sistemas. DHCP no solo ahorra tiempo, sino que evita errores humanos en el direccionamiento. La implementación de este material me ha permitido profundizar en la importancia de la seguridad (DHCP Snooping) y en la arquitectura de redes complejas mediante el uso de Agentes Relay.
+
 
